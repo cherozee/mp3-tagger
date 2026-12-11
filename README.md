@@ -1,4 +1,4 @@
-# Audio Tagger (`spotify-tagger`)
+# MP3 Tagger
 
 A Python CLI tool that scans a folder of `.mp3` and `.opus` files, matches tracks using **Deezer**, **iTunes**, **YouTube Music**, **MusicBrainz**, and **YouTube** (no account or API key required) or **Spotify**, and fills in missing metadata tags and cover art without altering filenames or overwriting existing tags.
 
